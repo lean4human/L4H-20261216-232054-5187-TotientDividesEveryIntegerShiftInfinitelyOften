@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-232054-5187-TotientDividesEveryIntegerShiftInfinitelyOften",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "164a8f56937e7e22acdec70cd9ca935696a31da75ac85c486362039b01f6cdc7",
+      "source": {
+        "revision": "e8ad2b296ccca1891a62d187ec17b14597bed53e",
+        "path": "README.md",
+        "sha256": "0a8388030de4d5d5d264a71cbc175931d235e1ec3b92649d09d836d2d14c92d7",
+        "authors": [
+          "Ronald L. Graham"
+        ],
+        "locator": "Printed page 295, the final sentence of the paragraph on Euler’s totient function, beginning “R. L. Graham has conjectured”.",
+        "prior_credit": "Ronald L. Graham proposed the conjecture. Paul Erdős and Underwood Dudley recorded it in 1983. Richard K. Guy discussed it in Problem B37 of the third edition of his book."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $a$, are there infinitely many positive integers $n$ satisfying the following divisibility relation?\n\n$$\\varphi(n)\\mid n+a$$",
+          "title": "Graham’s conjecture on infinitely many totient divisibility solutions for each integer shift",
+          "value": "Formalization makes the scope of Graham’s conjecture explicit. Every integer shift has its own infinite set of positive solutions, and integer divisibility covers zero and negative shifted values."
+        },
+        "zh": {
+          "statement": "对于每个整数 $a$，是否都有无穷多个正整数 $n$ 满足下列整除关系？\n\n$$\\varphi(n)\\mid n+a$$",
+          "title": "格雷厄姆关于每个整数平移量下欧拉函数整除有无穷多解的猜想",
+          "value": "形式化明确了格雷厄姆猜想的范围。每个整数平移量各有无穷多个正整数解，整数整除也涵盖平移后为零或为负的情形。"
+        }
+      }
+    }
+  }
 }
